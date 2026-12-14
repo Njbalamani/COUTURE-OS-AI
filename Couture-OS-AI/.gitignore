@@ -1,0 +1,39 @@
+# Environment and local state
+.env
+.env.*
+!.env.example
+.run/
+.tools/
+*.pid
+
+# Java / Maven
+**/target/
+**/*.class
+**/uploads/
+*.log
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.venv/
+**/venv/
+
+# Node / Vite
+**/node_modules/
+**/dist/
+**/.vite/
+*.tsbuildinfo
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local data and archives
+*.zip
+*.7z
+*.sqlite
+*.db

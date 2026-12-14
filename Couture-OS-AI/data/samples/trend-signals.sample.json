@@ -1,0 +1,30 @@
+{
+  "dataset": "couture-os-ai-development-trends",
+  "version": "1.0.0",
+  "isDevelopmentData": true,
+  "season": "SS26",
+  "region": "global",
+  "signals": [
+    {
+      "category": "Eveningwear",
+      "direction": "RISING",
+      "confidence": 0.74,
+      "summary": "Liquid drape and disciplined column silhouettes continue to lead editorial eveningwear.",
+      "colorHexes": ["#C9A227", "#0B0B0D", "#E8E2D4"]
+    },
+    {
+      "category": "Tailoring",
+      "direction": "STABLE",
+      "confidence": 0.68,
+      "summary": "Soft-shoulder tailoring with traceable wool remains a commercial anchor.",
+      "colorHexes": ["#2C3550", "#8A7B68", "#F1EEE7"]
+    },
+    {
+      "category": "Outerwear",
+      "direction": "RISING",
+      "confidence": 0.71,
+      "summary": "Technical shells and modular layering support the cyber-couture narrative.",
+      "colorHexes": ["#3D4A54", "#7A2E2E", "#9B6CFF"]
+    }
+  ]
+}

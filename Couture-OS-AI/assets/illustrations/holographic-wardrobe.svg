@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Holographic Wardrobe</title>
+  <desc id="desc">Original anime-inspired holographic wardrobe with floating couture looks and an AI styling assistant.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08070d"/><stop offset="1" stop-color="#181021"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f6e7bd"/><stop offset="1" stop-color="#9d702b"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c7a6ff" stop-opacity="0.18"/><stop offset="1" stop-color="#6d3bff" stop-opacity="0.03"/></linearGradient>
+    <linearGradient id="lookA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6dfe8"/><stop offset="1" stop-color="#7d3556"/></linearGradient>
+    <linearGradient id="lookB" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2c214a"/><stop offset="1" stop-color="#0c0914"/></linearGradient>
+    <linearGradient id="lookC" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8b46a"/><stop offset="1" stop-color="#56391c"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="420" rx="500" ry="360" fill="#6f3dff" opacity="0.08"/>
+  <g stroke="#d8b46a" opacity="0.17"><path d="M0 660 H1200 M0 710 H1200"/><path d="M100 0 V800 M1100 0 V800"/></g>
+  <text x="84" y="92" font-family="Georgia, serif" font-size="36" fill="#f8eedb">THE HOLOGRAPHIC WARDROBE</text>
+  <text x="86" y="122" font-family="Segoe UI, sans-serif" font-size="14" letter-spacing="2.4" fill="#b8a7c4">DIGITAL LOOKS · CURATED BY AI · WORN IN IMAGINATION</text>
+
+  <g transform="translate(224 168)">
+    <rect x="0" y="0" width="752" height="510" rx="34" fill="url(#glass)" stroke="#b68cff" stroke-opacity="0.38"/>
+    <rect x="18" y="18" width="716" height="474" rx="24" fill="#09070e" fill-opacity="0.54" stroke="#d8b46a" stroke-opacity="0.18"/>
+    <path d="M376 18 V492" stroke="#d8b46a" stroke-opacity="0.2"/>
+    <g>
+      <path d="M118 386 C108 310 116 248 152 204 C184 166 226 158 260 184 C282 236 274 318 242 386 Z" fill="url(#lookA)"/>
+      <path d="M154 204 C168 166 240 166 258 184 C232 174 192 174 154 204 Z" fill="#f7e9ef" opacity="0.35"/>
+      <path d="M178 176 C184 148 224 146 232 174" stroke="#d8b46a" stroke-width="2" fill="none"/>
+      <ellipse cx="190" cy="396" rx="92" ry="14" fill="#050409" opacity="0.8"/>
+    </g>
+    <g>
+      <path d="M320 388 C304 316 310 240 348 198 C380 164 422 166 446 204 C470 252 458 330 430 388 Z" fill="url(#lookB)"/>
+      <path d="M348 198 C370 218 410 218 446 204" stroke="#b68cff" stroke-width="2" fill="none" opacity="0.6"/>
+      <path d="M366 180 C376 152 410 152 420 180" stroke="#d8b46a" stroke-width="2" fill="none"/>
+      <ellipse cx="382" cy="396" rx="88" ry="14" fill="#050409" opacity="0.8"/>
+    </g>
+    <g>
+      <path d="M526 386 C510 308 524 236 562 200 C594 170 634 174 654 210 C676 262 660 334 632 386 Z" fill="url(#lookC)"/>
+      <path d="M558 202 C584 216 624 212 650 210" stroke="#f6e7bd" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M580 178 C592 152 622 152 634 178" stroke="#d8b46a" stroke-width="2" fill="none"/>
+      <ellipse cx="590" cy="394" rx="82" ry="14" fill="#050409" opacity="0.8"/>
+    </g>
+    <g fill="#d8b46a" font-family="Consolas, monospace" font-size="9">
+      <text x="112" y="440">LOOK 01 / ROSE NOIR</text><text x="316" y="440">LOOK 02 / MIDNIGHT SILK</text><text x="520" y="440">LOOK 03 / GILDED CREPE</text>
+    </g>
+    <g filter="url(#glow)"><path d="M376 68 V448" stroke="#c7a6ff" stroke-opacity="0.3" stroke-dasharray="4 10"/></g>
+  </g>
+
+  <g transform="translate(320 606)" opacity="0.94">
+    <rect x="0" y="0" width="560" height="70" rx="18" fill="#0c0812" stroke="#d8b46a" stroke-opacity="0.3"/>
+    <circle cx="40" cy="35" r="16" fill="#6d3bff" fill-opacity="0.2" stroke="#c7a6ff" stroke-opacity="0.6"/>
+    <path d="M33 35 C37 28 43 28 47 35 C43 42 37 42 33 35 Z" fill="#f2e7ff"/>
+    <text x="70" y="31" font-family="Segoe UI, sans-serif" font-size="11" fill="#eee4f6">AI STYLIST</text>
+    <text x="70" y="50" font-family="Segoe UI, sans-serif" font-size="10" fill="#a493b1">“Pair Look 02 with the pearl choker for the midnight reception.”</text>
+    <text x="520" y="39" text-anchor="end" font-family="Consolas, monospace" font-size="9" fill="#d8b46a">PERSONALISED</text>
+  </g>
+
+  <g fill="#d8b46a" opacity="0.55"><circle cx="104" cy="182" r="2.5"/><circle cx="1096" cy="210" r="2"/><circle cx="980" cy="684" r="2.5"/><circle cx="182" cy="700" r="2"/></g>
+</svg>

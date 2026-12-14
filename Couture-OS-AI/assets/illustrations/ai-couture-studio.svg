@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">AI Couture Studio</title>
+  <desc id="desc">Original anime-inspired illustration of a designer working with an AI atelier assistant and a holographic dress form.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a0810"/><stop offset="1" stop-color="#1a1222"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4dda8"/><stop offset="1" stop-color="#a4762f"/></linearGradient>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8b4ff" stop-opacity="0.7"/><stop offset="1" stop-color="#5f35ff" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8e7ef"/><stop offset="0.5" stop-color="#c88aab"/><stop offset="1" stop-color="#5e2f4c"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g opacity="0.16" stroke="#d8b46a"><path d="M0 600 H1200 M0 660 H1200 M0 720 H1200"/><path d="M180 0 V800 M300 0 V800 M1000 0 V800"/></g>
+  <rect x="86" y="92" width="1028" height="590" rx="28" fill="#100b17" stroke="#d8b46a" stroke-opacity="0.28"/>
+  <path d="M86 156 H1114" stroke="#d8b46a" stroke-opacity="0.2"/>
+  <text x="126" y="132" font-family="Georgia, serif" font-size="22" fill="#f2dfb4">ATELIER 07 · DIGITAL COUTURE LAB</text>
+  <text x="966" y="132" font-family="Consolas, monospace" font-size="11" fill="#8c7a99">LIVE CONCEPT BOARD</text>
+
+  <g transform="translate(180 220)">
+    <ellipse cx="190" cy="410" rx="190" ry="32" fill="#050408" opacity="0.75"/>
+    <path d="M148 386 C140 310 152 268 190 242 C228 268 240 310 232 386 Z" fill="url(#dress)"/>
+    <path d="M158 386 C170 334 182 302 190 274 C198 302 210 334 222 386 Z" fill="#f7e3ee" opacity="0.22"/>
+    <path d="M190 242 C174 220 176 194 190 174 C204 194 206 220 190 242 Z" fill="#efd5c4"/>
+    <circle cx="190" cy="252" r="3" fill="#d8b46a"/>
+    <path d="M146 384 H234" stroke="#d8b46a" stroke-width="2"/>
+    <g stroke="#d8b46a" stroke-opacity="0.35"><ellipse cx="190" cy="286" rx="42" ry="10" fill="none"/><ellipse cx="190" cy="330" rx="54" ry="12" fill="none"/></g>
+    <g filter="url(#glow)"><path d="M190 148 V92 M190 92 H268" stroke="#b68cff" stroke-opacity="0.6"/><circle cx="268" cy="92" r="5" fill="#d8b46a"/></g>
+  </g>
+
+  <g transform="translate(520 214)">
+    <rect x="0" y="0" width="330" height="228" rx="16" fill="#0b0811" stroke="#b68cff" stroke-opacity="0.35"/>
+    <text x="20" y="26" font-family="Consolas, monospace" font-size="10" fill="#d8b46a">AI ATELIER ASSISTANT / v1.0</text>
+    <g transform="translate(28 52)">
+      <circle cx="28" cy="32" r="24" fill="url(#holo)" stroke="#d9bfff" stroke-opacity="0.7"/>
+      <path d="M14 32 C20 20 36 20 42 32 C36 44 20 44 14 32 Z" fill="#f1e5ff" opacity="0.9"/>
+      <circle cx="28" cy="32" r="6" fill="#452b70"/>
+    </g>
+    <text x="104" y="68" font-family="Segoe UI, sans-serif" font-size="14" fill="#f3e9ff">Good evening, designer.</text>
+    <text x="104" y="90" font-family="Segoe UI, sans-serif" font-size="11" fill="#aa9bbd">I prepared 3 fabric stories for the midnight capsule.</text>
+    <g font-family="Consolas, monospace" font-size="9">
+      <rect x="28" y="118" width="270" height="1" fill="#d8b46a" opacity="0.25"/>
+      <text x="28" y="142" fill="#d8b46a">SILK SATIN</text><text x="244" y="142" fill="#e9ddf7">94%</text>
+      <rect x="28" y="154" width="270" height="4" rx="2" fill="#241b2e"/><rect x="28" y="154" width="254" height="4" rx="2" fill="url(#gold)"/>
+      <text x="28" y="181" fill="#c7b4dc">RECYCLED CREPE</text><text x="244" y="181" fill="#e9ddf7">88%</text>
+      <rect x="28" y="193" width="270" height="4" rx="2" fill="#241b2e"/><rect x="28" y="193" width="238" height="4" rx="2" fill="#9b6cff"/>
+    </g>
+  </g>
+
+  <g transform="translate(525 480)">
+    <rect x="0" y="0" width="330" height="152" rx="16" fill="#0b0811" stroke="#d8b46a" stroke-opacity="0.28"/>
+    <text x="20" y="28" font-family="Segoe UI, sans-serif" font-size="12" fill="#e9ddf7">Concept palette</text>
+    <g>
+      <rect x="20" y="48" width="54" height="64" rx="8" fill="#2a1628"/><rect x="82" y="48" width="54" height="64" rx="8" fill="#7c3558"/><rect x="144" y="48" width="54" height="64" rx="8" fill="#d8b46a"/><rect x="206" y="48" width="54" height="64" rx="8" fill="#f1dfea"/><rect x="268" y="48" width="34" height="64" rx="8" fill="#6f4bff"/>
+    </g>
+    <text x="20" y="136" font-family="Consolas, monospace" font-size="9" fill="#9f8dab">OBSIDIAN · BURGUNDY · CHAMPAGNE · IVORY · VIOLET</text>
+  </g>
+
+  <g transform="translate(900 228)">
+    <path d="M42 428 C8 342 20 274 72 226 C104 196 142 182 178 188 C204 232 202 300 174 366 C152 416 112 440 42 428 Z" fill="#24162c" opacity="0.96"/>
+    <path d="M84 234 C96 184 150 176 166 216 C180 252 166 292 140 316 C114 298 94 272 84 234 Z" fill="#efd4c2"/>
+    <path d="M78 222 C96 168 164 164 180 216 C170 198 144 188 124 198 C108 188 88 200 78 222 Z" fill="#2a1b31"/>
+    <path d="M82 222 C68 270 76 330 120 364 C96 316 90 262 98 222 Z" fill="#33203a"/>
+    <path d="M178 216 C194 264 184 326 146 360 C162 314 166 258 158 220 Z" fill="#33203a"/>
+    <circle cx="114" cy="250" r="3.5" fill="#5b304d"/><circle cx="150" cy="250" r="3.5" fill="#5b304d"/>
+    <path d="M124 274 C132 279 142 279 150 274" stroke="#b56c78" stroke-width="1.8" fill="none"/>
+    <path d="M110 332 C138 346 162 340 180 322" stroke="#d8b46a" stroke-width="2" fill="none" opacity="0.8"/>
+    <path d="M58 392 C98 374 148 374 188 392" stroke="#b68cff" stroke-opacity="0.55" stroke-width="2" fill="none"/>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="10" fill="#806f8d"><text x="126" y="708">COUTURE-OS-AI / ORIGINAL ILLUSTRATION / 2026</text><text x="916" y="708">ART DIRECTION: N J BALA MANIKANTAN</text></g>
+</svg>

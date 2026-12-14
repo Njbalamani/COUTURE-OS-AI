@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">COUTURE OS AI — Haute Couture Intelligence</title>
+  <desc id="desc">Original anime-inspired fashion technology banner with a digital couture designer, holographic runway and AI assistant.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08070c"/>
+      <stop offset="0.55" stop-color="#120d18"/>
+      <stop offset="1" stop-color="#1b1020"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6e7bd"/>
+      <stop offset="0.45" stop-color="#d8b46a"/>
+      <stop offset="1" stop-color="#8d6428"/>
+    </linearGradient>
+    <linearGradient id="gown" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f7e9f3"/>
+      <stop offset="0.3" stop-color="#d9a7c7"/>
+      <stop offset="0.65" stop-color="#8c3f63"/>
+      <stop offset="1" stop-color="#301425"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b98cff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#5a2dff" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="runway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8b46a" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#d8b46a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f4dcae" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#9a6dff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#08070c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.55" fill="#ffffff" opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="720" fill="url(#night)"/>
+  <rect width="1600" height="720" fill="url(#grain)"/>
+  <ellipse cx="1130" cy="335" rx="470" ry="360" fill="url(#halo)"/>
+
+  <g opacity="0.22" stroke="#d8b46a" stroke-width="1">
+    <path d="M0 585 L1600 285"/><path d="M0 625 L1600 325"/><path d="M0 665 L1600 365"/>
+    <path d="M120 720 L1600 440"/><path d="M260 720 L1600 500"/>
+  </g>
+  <path d="M880 720 L1135 410 L1285 410 L1500 720 Z" fill="url(#runway)" opacity="0.62"/>
+  <g opacity="0.38" stroke="#f2d69a" stroke-width="1.5">
+    <path d="M900 720 L1150 420"/><path d="M1260 720 L1245 420"/>
+    <path d="M1010 720 L1185 420"/><path d="M1380 720 L1310 420"/>
+  </g>
+
+  <g>
+    <rect x="74" y="66" width="86" height="3" rx="1.5" fill="url(#gold)"/>
+    <text x="74" y="104" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="5.5" fill="#e7d3a4">MAISON DE L’INTELLIGENCE</text>
+    <text x="72" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" fill="#fff9ef">COUTURE</text>
+    <text x="76" y="284" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" fill="url(#gold)">OS · AI</text>
+    <text x="78" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="2.2" fill="#cfc2d9">HAUTE COUTURE × FASHION INTELLIGENCE × DIGITAL RUNWAY</text>
+    <path d="M78 370 H610" stroke="url(#gold)" stroke-width="1" opacity="0.55"/>
+    <text x="78" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#b9aebf">A luxury operating system for design studios: materials, collections,</text>
+    <text x="78" y="443" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#b9aebf">AI concepts, production, sustainability and immersive showrooms.</text>
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.2">
+      <rect x="78" y="492" width="122" height="34" rx="17" fill="#d8b46a" fill-opacity="0.12" stroke="#d8b46a" stroke-opacity="0.55"/>
+      <text x="139" y="514" text-anchor="middle" fill="#f0dbad">AI STYLING</text>
+      <rect x="212" y="492" width="146" height="34" rx="17" fill="#9b6cff" fill-opacity="0.1" stroke="#b68cff" stroke-opacity="0.55"/>
+      <text x="285" y="514" text-anchor="middle" fill="#ddc9ff">DIGITAL COUTURE</text>
+      <rect x="370" y="492" width="156" height="34" rx="17" fill="#e5a5c2" fill-opacity="0.09" stroke="#e5a5c2" stroke-opacity="0.5"/>
+      <text x="448" y="514" text-anchor="middle" fill="#f4c9dc">RUNWAY STORIES</text>
+    </g>
+    <text x="78" y="651" font-family="Consolas, monospace" font-size="12" fill="#8d8099">SPRING / SUMMER 2026 · PRIVATE ATELIER SYSTEM</text>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="1148" cy="168" r="75" fill="none" stroke="#d8b46a" stroke-opacity="0.55"/>
+    <circle cx="1148" cy="168" r="92" fill="none" stroke="#9b6cff" stroke-opacity="0.28"/>
+    <path d="M1091 168 H1205 M1148 111 V225" stroke="#f4dcae" stroke-opacity="0.28"/>
+  </g>
+
+  <g>
+    <path d="M1109 610 C1068 520 1050 432 1085 353 C1104 309 1127 280 1158 254 C1189 280 1212 309 1231 353 C1266 432 1248 520 1207 610 Z" fill="url(#gown)" opacity="0.95"/>
+    <path d="M1098 610 C1127 542 1145 482 1158 410 C1171 482 1189 542 1218 610 Z" fill="#f6deeb" opacity="0.17"/>
+    <path d="M1084 360 C1055 406 1044 462 1056 528 C1071 474 1081 424 1098 388 Z" fill="#e8b5cf" opacity="0.55"/>
+    <path d="M1232 360 C1261 406 1272 462 1260 528 C1245 474 1235 424 1218 388 Z" fill="#e8b5cf" opacity="0.55"/>
+    <path d="M1158 254 C1136 224 1139 188 1158 160 C1177 188 1180 224 1158 254 Z" fill="#f4d9c9"/>
+    <path d="M1110 178 C1120 124 1196 117 1211 178 C1225 236 1198 292 1158 306 C1119 292 1097 236 1110 178 Z" fill="#1b1521"/>
+    <path d="M1122 177 C1128 133 1189 128 1201 177 C1210 216 1191 261 1158 273 C1125 261 1114 216 1122 177 Z" fill="#f0d3c2"/>
+    <path d="M1117 169 C1125 126 1187 118 1205 165 C1186 154 1162 150 1142 160 C1134 151 1124 157 1117 169 Z" fill="#241827"/>
+    <path d="M1117 169 C1107 210 1114 264 1151 300 C1126 248 1122 204 1128 171 Z" fill="#2b1c30"/>
+    <path d="M1200 169 C1212 210 1205 265 1168 301 C1194 248 1197 204 1191 171 Z" fill="#2b1c30"/>
+    <path d="M1137 207 C1144 202 1151 202 1157 207" stroke="#a76a68" stroke-width="2" fill="none" opacity="0.65"/>
+    <path d="M1160 207 C1166 202 1173 202 1180 207" stroke="#a76a68" stroke-width="2" fill="none" opacity="0.65"/>
+    <circle cx="1143" cy="218" r="3.2" fill="#5b2f4a"/><circle cx="1172" cy="218" r="3.2" fill="#5b2f4a"/>
+    <path d="M1152 243 C1157 246 1162 246 1167 243" stroke="#b56c78" stroke-width="1.7" fill="none"/>
+    <path d="M1100 390 C1134 416 1183 416 1217 390" stroke="#d8b46a" stroke-width="2" fill="none" opacity="0.75"/>
+    <path d="M1087 360 C1110 382 1206 382 1229 360" stroke="#f4e1b6" stroke-width="1" fill="none" opacity="0.55"/>
+    <circle cx="1158" cy="392" r="7" fill="#d8b46a" opacity="0.9"/>
+  </g>
+
+  <g transform="translate(1278 266)" opacity="0.94">
+    <rect x="0" y="0" width="236" height="178" rx="18" fill="#0d0913" fill-opacity="0.78" stroke="#b68cff" stroke-opacity="0.48"/>
+    <path d="M18 24 H218" stroke="#d8b46a" stroke-opacity="0.4"/>
+    <text x="18" y="18" font-family="Consolas, monospace" font-size="9" fill="#d8b46a" letter-spacing="1.4">AI ATELIER ASSISTANT</text>
+    <circle cx="34" cy="58" r="12" fill="url(#violet)" stroke="#c8a8ff" stroke-opacity="0.8"/>
+    <path d="M28 58 C32 51 36 51 40 58 M28 58 C32 65 36 65 40 58" stroke="#f1e4ff" stroke-width="1.4" fill="none"/>
+    <text x="56" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#e9ddf6">Palette intelligence ready</text>
+    <text x="56" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#9d90aa">12 couture looks · 4 fabric stories</text>
+    <rect x="18" y="92" width="198" height="5" rx="2.5" fill="#2a2034"/>
+    <rect x="18" y="92" width="146" height="5" rx="2.5" fill="url(#gold)"/>
+    <text x="18" y="117" font-family="Consolas, monospace" font-size="9" fill="#8f8199">CONFIDENCE 0.996</text>
+    <rect x="18" y="132" width="56" height="26" rx="13" fill="#d8b46a" fill-opacity="0.13" stroke="#d8b46a" stroke-opacity="0.35"/>
+    <text x="46" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#edd7a8">SHIRT DRESS</text>
+    <rect x="82" y="132" width="56" height="26" rx="13" fill="#9b6cff" fill-opacity="0.13" stroke="#b68cff" stroke-opacity="0.35"/>
+    <text x="110" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#d9c4ff">CASUAL</text>
+  </g>
+
+  <g fill="#d8b46a" opacity="0.65">
+    <circle cx="866" cy="188" r="3"/><circle cx="1500" cy="472" r="2.5"/><circle cx="984" cy="106" r="2"/>
+    <circle cx="1338" cy="610" r="2"/><circle cx="766" cy="516" r="2"/><circle cx="1462" cy="120" r="1.8"/>
+  </g>
+</svg>

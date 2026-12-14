@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">COUTURE OS AI monogram</title>
+  <desc id="desc">Champagne-gold interlocking C and O monogram on obsidian.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9edc9"/><stop offset="0.45" stop-color="#d8b46a"/><stop offset="1" stop-color="#8d6428"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#08070c"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#d8b46a" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="256" cy="256" r="166" fill="none" stroke="#d8b46a" stroke-opacity="0.12" stroke-width="1"/>
+  <path d="M316 176 C290 150 244 142 208 162 C164 186 146 240 160 286 C176 338 232 366 280 350 C304 342 324 326 336 304" fill="none" stroke="url(#gold)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M196 336 C170 310 162 266 178 230 C198 184 254 166 298 190 C334 210 350 258 336 300" fill="none" stroke="#f4e2bb" stroke-width="8" stroke-linecap="round" opacity="0.68"/>
+  <path d="M382 160 L404 114 L426 160 L472 182 L426 204 L404 250 L382 204 L336 182 Z" fill="url(#gold)" opacity="0.9"/>
+  <text x="256" y="432" text-anchor="middle" font-family="Consolas, monospace" font-size="11" letter-spacing="5" fill="#bda67b">COUTURE OS AI</text>
+</svg>
